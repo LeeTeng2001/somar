@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://t2v5dti20rtx"
-path="res://.godot/imported/Ratfish-Old-Wide.png-90b80351b121635bedf9e6f0eb82cb49.ctex"
+path="res://.godot/imported/Ratfish-Old-Wide.png-5c9b1011c9e909bcb3aaed76fafde6aa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://scenes/2d/test/textures/Ratfish-Old-Wide.png"
-dest_files=["res://.godot/imported/Ratfish-Old-Wide.png-90b80351b121635bedf9e6f0eb82cb49.ctex"]
+source_file="res://scenes/2d/textures/Ratfish-Old-Wide.png"
+dest_files=["res://.godot/imported/Ratfish-Old-Wide.png-5c9b1011c9e909bcb3aaed76fafde6aa.ctex"]
 
 [params]
 
