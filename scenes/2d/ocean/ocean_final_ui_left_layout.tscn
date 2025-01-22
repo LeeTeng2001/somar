@@ -24,24 +24,9 @@ layout_mode = 0
 offset_right = 1920.0
 offset_bottom = 1080.0
 theme_override_constants/margin_left = 30
-theme_override_constants/margin_top = 20
+theme_override_constants/margin_top = 15
 theme_override_constants/margin_right = 30
 theme_override_constants/margin_bottom = 30
-
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
-layout_mode = 2
-theme_override_constants/separation = 50
-
-[node name="LeftColumn" type="VBoxContainer" parent="MarginContainer/HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_stretch_ratio = 0.7
-theme_override_constants/separation = 40
-alignment = 1
-
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/LeftColumn"]
-layout_mode = 2
-theme_override_constants/separation = 10
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
 layout_mode = 2
@@ -50,7 +35,7 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="BottleNoseDolphin" type="TextureRect" parent="MarginContainer/VBoxContainer/ImageContainer"]
+[node name="Animal" type="TextureRect" parent="MarginContainer/VBoxContainer/ImageContainer"]
 layout_mode = 2
 texture = ExtResource("2_s3fqp")
 
@@ -61,10 +46,107 @@ theme_type_variation = &"TitleLabel"
 text = "OCEAN_FINAL_UI_L_LOC_NAME"
 horizontal_alignment = 1
 
-[node name="ContentLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+[node name="Size" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/Size"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/Size/VBoxContainer"]
 layout_mode = 2
 theme = ExtResource("2_w66t3")
+theme_type_variation = &"LabelLabel"
+text = "OCEAN_FINAL_UI_L_SIZE_LABEL"
+
+[node name="Content" type="Label" parent="MarginContainer/VBoxContainer/Size"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("2_w66t3")
 theme_type_variation = &"ContentLabel"
-theme_override_font_sizes/font_size = 35
-text = "OCEAN_FINAL_UI_L_CONTENT"
+text = "OCEAN_FINAL_UI_L_SIZE_CONTENT"
+autowrap_mode = 2
+
+[node name="Weight" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/Weight"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/Weight/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_w66t3")
+theme_type_variation = &"LabelLabel"
+text = "OCEAN_FINAL_UI_L_WEIGHT_LABEL"
+
+[node name="Content" type="Label" parent="MarginContainer/VBoxContainer/Weight"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("2_w66t3")
+theme_type_variation = &"ContentLabel"
+text = "OCEAN_FINAL_UI_L_WEIGHT_CONTENT"
+autowrap_mode = 2
+
+[node name="Diet" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/Diet"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/Diet/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_w66t3")
+theme_type_variation = &"LabelLabel"
+text = "OCEAN_FINAL_UI_L_DIET_LABEL"
+
+[node name="Content" type="Label" parent="MarginContainer/VBoxContainer/Diet"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("2_w66t3")
+theme_type_variation = &"ContentLabel"
+text = "OCEAN_FINAL_UI_L_DIET_CONTENT"
+autowrap_mode = 2
+
+[node name="Habitat" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/Habitat"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/Habitat/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_w66t3")
+theme_type_variation = &"LabelLabel"
+text = "OCEAN_FINAL_UI_L_HABITAT_LABEL"
+
+[node name="Content" type="Label" parent="MarginContainer/VBoxContainer/Habitat"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("2_w66t3")
+theme_type_variation = &"ContentLabel"
+text = "OCEAN_FINAL_UI_L_HABITAT_CONTENT"
+autowrap_mode = 2
+
+[node name="Fact" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/Fact"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/Fact/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_w66t3")
+theme_type_variation = &"LabelLabel"
+text = "OCEAN_FINAL_UI_L_FACT_LABEL"
+
+[node name="Content" type="Label" parent="MarginContainer/VBoxContainer/Fact"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("2_w66t3")
+theme_type_variation = &"ContentLabel"
+text = "OCEAN_FINAL_UI_L_FACT_CONTENT"
 autowrap_mode = 2
